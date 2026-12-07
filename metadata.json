@@ -1,0 +1,8 @@
+{
+  "name": "Hearth & Rye",
+  "description": "Local sourdough and viennoiserie bakery featuring a daily bake schedule, seasonal menu, and online pickup or courier ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
